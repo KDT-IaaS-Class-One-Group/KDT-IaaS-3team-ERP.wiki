@@ -5,8 +5,7 @@
 <ul>
   <a href="https://www.figma.com/file/KFJTXPLlKytj6g7gXrDQmt/ERP-Team-3?type=whiteboard&node-id=0-1&t=Q8tZ9ZKbpylIBl8R-0">📌 Figma</a>
 </ul>
-    
-  </li>
+  <a href="https://www.notion.so/kongukjae/3-IA-773b670f5c764181899584cdd5661abb?pvs=4">📌 IA 설계서</a>
 </ul>
 
 <h2>📆 계획</h2>
