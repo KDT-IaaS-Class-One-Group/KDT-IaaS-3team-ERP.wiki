@@ -1,20 +1,16 @@
-<h1>📣 공지사항</h1>
+<h1>📣 ERP</h1>
 <ul>
-  <li>
-  </li>
+  <a href="https://www.notion.so/kongukjae/c77062a98430405a9ff04eecb7938847?pvs=4">📌 팀 노션 페이지</a>
 </ul>
-<h1>📆 계획</h1>
-<h2><img src="https://uxwing.com/wp-content/themes/uxwing/download/time-and-date/week-icon.svg"> 주간계획</h2>
-<h1> 회의록</h1>
 <ul>
-  <li>
-    <a href="https://github.com/KDT-IaaS-Class-One-Group/KDT-IaaS-3team-ERP/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">23-12-11 (화) 회의록</a>
+  <a href="https://www.figma.com/file/KFJTXPLlKytj6g7gXrDQmt/ERP-Team-3?type=whiteboard&node-id=0-1&t=Q8tZ9ZKbpylIBl8R-0">📌 Figma</a>
+</ul>
+    
   </li>
 </ul>
 
+<h2>📆 계획</h2>
 
-<h1>😡 에러 정리</h1>
-<ul>
-  <li>
-  </li>
-</ul>
+<h2>📃 회의록</h2>
+  <a href="https://github.com/KDT-IaaS-Class-One-Group/KDT-IaaS-3team-ERP/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">23-12-11 (화) 회의록</a>
+<h2>😡 에러</h2>
