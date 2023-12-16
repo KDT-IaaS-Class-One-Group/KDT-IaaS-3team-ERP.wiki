@@ -1,1 +1,1 @@
-Welcome to the KDT-IaaS-3team-ERP wiki!
+Team 3 잔잔바리 팀의 Wiki입니다!
