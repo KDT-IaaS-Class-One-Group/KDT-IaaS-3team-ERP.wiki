@@ -12,5 +12,5 @@
 <h2>📆 계획</h2>
 
 <h2>📃 회의록</h2>
-  <a href="https://github.com/KDT-IaaS-Class-One-Group/KDT-IaaS-3team-ERP/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">23-12-11 (화) 회의록</a>
+  <a href="https://github.com/KDT-IaaS-Class-One-Group/KDT-IaaS-3team-ERP/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">회의록 모음</a>
 <h2>😡 에러</h2>
