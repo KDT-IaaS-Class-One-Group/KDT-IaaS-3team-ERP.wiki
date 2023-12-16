@@ -4,7 +4,7 @@
   </li>
 </ul>
 <h1>📆 계획</h1>
-<h2><img src="https://uxwing.com/wp-content/themes/uxwing/download/time-and-date/week-icon.png"> 주간계획</h2>
+<h2><img src="https://uxwing.com/wp-content/themes/uxwing/download/time-and-date/week-icon.svg"> 주간계획</h2>
 <h1> 회의록</h1>
 <ul>
   <li>
