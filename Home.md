@@ -2,4 +2,4 @@
 <h2>v1.0 - 바닐라 인터랙션 점검</h2>
 <h2>v2.0 - CRA 인터랙션 점검</h2>
 <a href="https://github.com/KDT-IaaS-Class-One-Group/KDT-IaaS-3team-ERP/wiki/CRA-%EC%9D%B8%ED%84%B0%EB%9E%99%EC%85%98-%EC%A0%90%EA%B2%80(v2.0.0)">CRA 시작하기</a>
-
+<h2>v3.0 - [CRA] ERP 프로젝트(Project A) 완성</h2>
