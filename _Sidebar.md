@@ -14,5 +14,5 @@
 <h2>📃 회의록</h2>
   <a href="https://github.com/KDT-IaaS-Class-One-Group/KDT-IaaS-3team-ERP/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">회의록 모음</a>
 <h2>😡 에러</h2>
-  <a href="https://github.com/KDT-IaaS-Class-One-Group/KDT-IaaS-3team-ERP/wiki/Error-Log"></a>
+  <a href="https://github.com/KDT-IaaS-Class-One-Group/KDT-IaaS-3team-ERP/wiki/Error-Log">에러 로그</a>
 
