@@ -12,7 +12,7 @@
 <h2>📆 계획</h2>
 
 <h2>📃 회의록</h2>
-  <a href="https://github.com/KDT-IaaS-Class-One-Group/KDT-IaaS-3team-ERP/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">회의록 모음</a>
+  <a href="https://www.notion.so/kongukjae/19ec0b09610f44e4aad4c55a0342866e?v=e9dca84a9f4f48569b3fad3b34463c55&pvs=4">팀장 회의록</a>
 <h2>😡 에러</h2>
   <a href="https://github.com/KDT-IaaS-Class-One-Group/KDT-IaaS-3team-ERP/wiki/Error-Log">에러 로그</a>
 
